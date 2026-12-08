@@ -1,0 +1,2 @@
+docker build . -t 1_11
+docker run -p 8080:8080 1_11
